@@ -28,7 +28,7 @@ async def generate_report(history: list[dict]) -> str:
     prompt = REPORT_PROMPT.format(conversation=conversation)
 
     response = await _get_client().messages.create(
-        model="claude-sonnet-4-6",
+        model="claude-haiku-4-5-20251001",
         max_tokens=2000,
         messages=[{"role": "user", "content": prompt}],
     )
